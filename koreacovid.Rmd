@@ -28,6 +28,12 @@ Research Question: - Is dying independent of sex?
 
 # Introduction
 
+The purpose of this study is to determine whether gender is related to the likelihood of a person dying to Covid-19. The data is collected from South Korea from January 1st 2020 to May 1st 2020. The variables that we are looking at are the patient's Sex and their result both of which are categorical variables. We will compare these two variables to see if there is a significan relationship between the two.
+
+$H_0$ : there is no significant relationship between a person's gender and whether they are dead to covid.
+
+$H_A$ : there is a significant relationship between a person's gender and whether they are dead to covid.
+
 # Data Results
 
 ## Graphical results    
