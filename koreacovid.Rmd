@@ -62,7 +62,6 @@ basicCC + geom_bar(stat="identity", position = "dodge")
 ```{r}
 table1 <- xtabs(~Sex + result, data=kData)
 rowPerc(table1)
-colPerc(table1)
 ```
 
 
@@ -70,6 +69,15 @@ colPerc(table1)
 Looking at the table we can see that 1.4% of the total count of women are dead compared to men who have a higher percentage at 3.0% of men dead due to Covid-19. Even though there are fewer men in the count, it still shows that the ratio of men dead to covid-19 compared to women is higher.
 
 ## Inferential results 
+
+```{r}
+chisq.test(table1)
+
+```
+
+
+The chi-square test was used to determine whether there is a significant relationship between sex and the outcome of Covid-19. the test showed a value of 10 with 1 degree of freedom and a p-value that is below 0.05. This means we can reject the null hypothesis and see that men have a higher percentage of death when infected with covid compared to women.
+
 
 # Conclusions
 
