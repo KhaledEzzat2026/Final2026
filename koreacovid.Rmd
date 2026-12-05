@@ -1,7 +1,7 @@
 ---
-title: "Initial Korean covid 19"
-author: "your name here"
-date: "todays date"
+title: "Korean covid 19"
+author: "Khaled"
+date: "Fall 2026"
 output:
   html_document: default
   pdf_document: default
@@ -80,4 +80,6 @@ The chi-square test was used to determine whether there is a significant relatio
 
 
 # Conclusions
+
+The goal for this study was to see if sex can determine if a person will die due to Covid-19. Based on the graphical, numerical, and inferential results we can see that men have a higher percentage of death (3.0%) compared to women(1.4%) and the p-value was shown to be below 0.05 value. This means we can reject the null hypothesis and say that there is a significant relationship between a person's outcome when infected with Covid-19 and their sex. However the count for the men was lower so that might have affected the percentage a bit and this doesn't mean that sex is only the determinant factor for death due to Covid-19.
 
