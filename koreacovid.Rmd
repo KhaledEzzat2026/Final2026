@@ -37,7 +37,26 @@ $H_A$ : there is a significant relationship between a person's gender and whethe
 # Data Results
 
 ## Graphical results    
+```{r}
+dd2 <- kData %>% group_by(Sex, result) %>% summarize(count=n()) %>% mutate(prcnt=count/sum(count))
 
+basicC <- ggplot(dd2,aes(x=Sex,y=count,fill=result))
+basicC + geom_bar(stat="identity",position="dodge")
+```
+ 
+ 
+ Based on the graph we can see that females are more likely to be alive when infected to Covid-19 compared to men who have more deaths than women. However there are fewer men involved in the count.
+ 
+```{r}
+basicCC <- ggplot(dd2,aes(x=Sex,y=prcnt*100,fill=result)) 
+basicCC + geom_bar(stat="identity", position = "dodge")
+```
+
+
+
+ we can see that there is a higher percentage of men dead to covid-19 compared to women who've been infected with covid-19.
+ 
+ 
 ## Numerical results
 
 ## Inferential results 
