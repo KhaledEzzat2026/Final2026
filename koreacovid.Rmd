@@ -59,6 +59,16 @@ basicCC + geom_bar(stat="identity", position = "dodge")
  
 ## Numerical results
 
+```{r}
+table1 <- xtabs(~Sex + result, data=kData)
+rowPerc(table1)
+colPerc(table1)
+```
+
+
+
+Looking at the table we can see that 1.4% of the total count of women are dead compared to men who have a higher percentage at 3.0% of men dead due to Covid-19. Even though there are fewer men in the count, it still shows that the ratio of men dead to covid-19 compared to women is higher.
+
 ## Inferential results 
 
 # Conclusions
